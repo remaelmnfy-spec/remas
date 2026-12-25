@@ -1,0 +1,23 @@
+div {
+    height: 100px;
+    width: 100px;
+    position: absolute;
+}
+
+#a {
+    border: 3px solid;
+    background-color: rgb(168, 80, 80);
+    /*display: none;*/
+    /*visibility: hidden;*/
+    z-index: 0;
+    
+}
+
+#b {
+    border-radius: 50%;
+    border: 3px solid;
+    background-color: rgb(235, 188, 127);
+    z-index: 1;
+}
+
+
